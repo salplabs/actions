@@ -149,6 +149,10 @@ Use one with `salpland/actions/build@main`.
 - **Skip the login.** In public repositories, [anyone can download](https://salp.app/docs/cli/ci#direct-downloads-for-phones).
 - **Release with a tag.** Push `v1.2.0`, and [the files are attached](https://salp.app/docs/cli/ci#attach-files-to-github-releases).
 
+## Contributing
+
+This repository is a copy that every stable Salp release updates. Found a bug or want to improve something? [Open an issue](https://github.com/salpland/salp/issues) or a pull request in [`salpland/salp`](https://github.com/salpland/salp), where the actions live in `packages/actions`.
+
 ## License
 
 Salp is open source under the [GNU AGPL 3.0](https://github.com/salpland/salp/blob/main/LICENSE). **Anything you make with it is yours to sell.**
