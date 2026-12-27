@@ -63,7 +63,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: salpland/actions/build@v1
+      - uses: salpland/actions/build@main
 ```
 
 The second one writes the comment. It never runs code from the pull request.
@@ -101,7 +101,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: salpland/actions/preview@v1
+      - uses: salpland/actions/preview@main
 ```
 
 </details>
@@ -121,7 +121,7 @@ Compare models, textures, particles and sounds without starting the game.
 | [`release`](release/action.yml) | Adds the files to a GitHub release     |
 | [`setup`](setup/action.yml)     | Installs `salp` for your own workflows |
 
-Use them as `salpland/actions/build@v1`. The [docs](https://salp.app/docs/cli/ci) have every setting.
+Use them as `salpland/actions/build@main`. The [docs](https://salp.app/docs/cli/ci) have every setting.
 
 <br>
 
